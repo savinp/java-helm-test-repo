@@ -1,0 +1,17 @@
+# AI SRE Copilot Automated Remediation Patch
+# Environment: prod
+# Service: fmtok8s-monolith
+# Approval: REM-20260824-1783DFBF
+
+{
+  "resource_type": "Deployment",
+  "resource_name": "fmtok8s-monolith",
+  "namespace": "prod",
+  "target_replicaset": "fmtok8s-monolith-86f4bcc545",
+  "target_images": [
+    {
+      "name": "helm-chart-example",
+      "image": "salaboy/fmtok8s-monolith:v0.1.0"
+    }
+  ]
+}
